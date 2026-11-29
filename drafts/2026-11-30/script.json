@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "broadcast_date": "2026-11-30",
+  "timezone": "Asia/Tokyo",
+  "script_id": "masuradio-20261130-work-v1",
+  "episode_title": "AIが書いた自動化、まずログだけで試す",
+  "chapters": [
+    {
+      "title": "Apps Scriptで提案と実行を分ける",
+      "role": "report",
+      "sources": [
+        {
+          "source": "Google Workspace Updates",
+          "title": "Easily customize and extend Google Workspace with Gemini in Apps Script",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html",
+          "article_published_date": "2026-11-16",
+          "retrieved_at": "2026-11-29T20:09:05.007Z",
+          "evidence_status": "body",
+          "section_heading": "Easily customize and extend Google Workspace with Gemini in Apps Script",
+          "evidence_excerpts": [
+            {
+              "id": "e1",
+              "text": "Gemini side panel in Apps Script generally available"
+            },
+            {
+              "id": "e2",
+              "text": "click Accept or Reject on individual blocks"
+            }
+          ]
+        },
+        {
+          "source": "Google for Developers",
+          "title": "Use the Gemini side panel in the Apps Script editor",
+          "url": "https://developers.google.com/apps-script/guides/gemini",
+          "article_published_date": null,
+          "retrieved_at": "2026-11-29T20:09:05.007Z",
+          "evidence_status": "body",
+          "section_heading": "Use the Gemini side panel in the Apps Script editor",
+          "evidence_excerpts": [
+            {
+              "id": "e1",
+              "text": "administrator must enable Gemini features"
+            },
+            {
+              "id": "e2",
+              "text": "language is set to English or the default setting"
+            },
+            {
+              "id": "e3",
+              "text": "standard Workspace OAuth permission prompts"
+            }
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "NANA",
+          "text": "おはようございます、ナナです。締め切りを過ぎたタスクだけ拾う。簡単そうですが、期限が空欄だったらどうでしょう。今日は、AIが書いた自動化を、本物の台帳に触れずに確かめる話です。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "十一月十六日、グーグルは、アップススクリプトのエディターでコードの作成や修正を手伝うジェミニのサイドパネルが、一般提供になったと発表しました。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "生成された変更はエディターの差分で確認できます。差分は全部まとめて承認するだけでなく、ブロックごとに採用か却下かを選べます。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "使えるかどうかは契約や設定によります。組織のワークスペースでは、対象のライセンスが必要で、管理者がジェミニ機能を有効にしていることも条件です。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "公式ガイドによると、サイドパネルの表示には、言語設定が英語またはデフォルトであることが条件です。表示の条件と、入力したプロンプトが通るかどうかは同じではありません。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "差分を採用することと、生成したスクリプトに権限を与えることも別です。保存したコードを初めて動かすときに権限の確認画面が出たら、何へのアクセスを求めているのかを確認します。"
+        }
+      ],
+      "claims": [
+        {
+          "segment_index": 1,
+          "excerpt_id": "S1E1"
+        },
+        {
+          "segment_index": 2,
+          "excerpt_id": "S1E2"
+        },
+        {
+          "segment_index": 3,
+          "excerpt_id": "S2E1"
+        },
+        {
+          "segment_index": 4,
+          "excerpt_id": "S2E2"
+        },
+        {
+          "segment_index": 5,
+          "excerpt_id": "S2E3"
+        }
+      ],
+      "story_points": [
+        {
+          "source_url": "https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html",
+          "segment_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "source_url": "https://developers.google.com/apps-script/guides/gemini",
+          "segment_indices": [
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DXハック：架空の4件で境界を確かめる",
+      "role": "practice",
+      "sources": [
+        {
+          "source": "Google for Developers",
+          "title": "Use the Gemini side panel in the Apps Script editor",
+          "url": "https://developers.google.com/apps-script/guides/gemini",
+          "article_published_date": null,
+          "retrieved_at": "2026-11-29T20:09:05.007Z",
+          "evidence_status": "body",
+          "section_heading": "Key guidelines and limitations",
+          "evidence_excerpts": [
+            {
+              "id": "e1",
+              "text": "standard Workspace OAuth permission prompts"
+            }
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "NANA",
+          "text": "ここからは番組の活用提案です。期限切れの確認を、まず通知も書き込みもしない小さなテストに分けます。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "題材は架空のタスク四件。判定日は十二月一日に固定します。ゼロイチは十一月三十日が期限で未完了。ゼロニは同じ期限で完了済み。ゼロサンは十二月一日が期限で未完了。ゼロヨンは期限が空欄で未完了です。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "新規の空のプロジェクトで、四件をコード内の配列に置き、期限が判定日より前で未完了の番号だけをログに出す関数を頼みます。シートの参照や更新、メール送信、自動実行の設定は入れない、と先に伝えます。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "実行する前に差分を見て、四件のどれが対象になるか、先に自分で予想します。今回の正解はゼロイチだけ。ゼロニが出れば完了条件の見落とし、ゼロサンが出れば当日を期限切れと扱った可能性、ゼロヨンが出れば空欄の扱いを見直します。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "シートやメールに触る処理が混じったり、不要な権限を求められたりしたら、その場で止めます。権限を追加して通すのではなく、配列とログだけの案に戻します。ログが正しくても、本物の台帳に接続するのは別の判断です。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "AIに最初から作業を任せるより、まず、何が拾われて何が拾われないかを人が言える状態にしておく。これならログ一行で、次の工程に進めるか判断できます。"
+        }
+      ],
+      "claims": [],
+      "story_points": [],
+      "practice": {
+        "target": "題材は架空のタスク四件。判定日は十二月一日に固定します。ゼロイチは十一月三十日が期限で未完了。ゼロニは同じ期限で完了済み。ゼロサンは十二月一日が期限で未完了。ゼロヨンは期限が空欄で未完了です。",
+        "action": "新規の空のプロジェクトで、四件をコード内の配列に置き、期限が判定日より前で未完了の番号だけをログに出す関数を頼みます。シートの参照や更新、メール送信、自動実行の設定は入れない、と先に伝えます。",
+        "check": "実行する前に差分を見て、四件のどれが対象になるか、先に自分で予想します。今回の正解はゼロイチだけ。ゼロニが出れば完了条件の見落とし、ゼロサンが出れば当日を期限切れと扱った可能性、ゼロヨンが出れば空欄の扱いを見直します。",
+        "stop": "シートやメールに触る処理が混じったり、不要な権限を求められたりしたら、その場で止めます。権限を追加して通すのではなく、配列とログだけの案に戻します。ログが正しくても、本物の台帳に接続するのは別の判断です。"
+      }
+    }
+  ]
+}
