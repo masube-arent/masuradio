@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "broadcast_date": "2026-12-01",
+  "timezone": "Asia/Tokyo",
+  "script_id": "masuradio-20261201-work-v1",
+  "episode_title": "AIのレビュー手順と参照ファイル、別々に確認",
+  "chapters": [
+    {
+      "title": "Geminiアプリのスキル共有",
+      "role": "report",
+      "sources": [
+        {
+          "source": "Google",
+          "title": "Share skills and add files from Google Drive, Gemini Notebook and Google Photos to your skills in the Gemini app",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html?m=1",
+          "article_published_date": "2026-11-16",
+          "retrieved_at": "2026-11-30T20:50:52.247Z",
+          "evidence_status": "body",
+          "section_heading": "Rollout pace and sharing",
+          "evidence_excerpts": [
+            {
+              "id": "e1",
+              "text": "Gradual rollout (up to 15 days for feature visibility) started on November 12, 2026"
+            },
+            {
+              "id": "e2",
+              "text": "you'll also need to share access to those files"
+            }
+          ]
+        },
+        {
+          "source": "Google",
+          "title": "Create & manage skills for Gemini Apps",
+          "url": "https://support.google.com/gemini/answer/17094296",
+          "article_published_date": null,
+          "retrieved_at": "2026-11-30T20:50:52.247Z",
+          "evidence_status": "body",
+          "section_heading": "Share skills & manage access",
+          "evidence_excerpts": [
+            {
+              "id": "e1",
+              "text": "View the skill’s description, instructions, and uploaded files"
+            },
+            {
+              "id": "e2",
+              "text": "click Add skill"
+            },
+            {
+              "id": "e3",
+              "text": "Copies don’t automatically sync"
+            },
+            {
+              "id": "e4",
+              "text": "can't be shared"
+            }
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "NANA",
+          "text": "おはようございます、ナナです。チームに資料レビューの手順を配ったのに、自分と同僚で返ってくる指摘が違う。どちらの答えが正しいかを比べる前に、同じ判断基準を読めたか、を分けて考えると見通しがよくなります。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "グーグルの十一月十六日の案内では、ワークスペースの早期リリースと計画的リリースの両ドメインで、十一月十二日から、ジェミニアプリのスキル共有などを段階的に展開したと説明しています。表示まで最大十五日という案内です。これは個々のアカウントでの利用確認とは別です。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "スキルの中にグーグルドライブの参照ファイルがある場合、スキルを共有するだけでは足りず、ファイルへのアクセスも別に共有する必要があります。たとえば、レビューの順番と、合否の根拠になる別ファイルは、別々に確認するということです。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "公式ヘルプでは、閲覧者でもスキルの説明や指示文、アップロードされたファイルを見られるとしています。閲覧のみなら指示文が隠れる、という意味ではありません。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "受け取った側は、共有されたスキルを追加して有効にします。同名スキルとの重複で個別のコピーを保存した場合、元のスキルを更新しても、そのコピーは自動では同期しません。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "また公式ヘルプでは、ノートブック付きのスキルは現時点では共有できないとされています。参照資料を付けられることと、その付け方のまま配れることは別です。"
+        }
+      ],
+      "claims": [
+        {
+          "segment_index": 1,
+          "excerpt_id": "S1E1"
+        },
+        {
+          "segment_index": 2,
+          "excerpt_id": "S1E2"
+        },
+        {
+          "segment_index": 3,
+          "excerpt_id": "S2E1"
+        },
+        {
+          "segment_index": 4,
+          "excerpt_id": "S2E2"
+        },
+        {
+          "segment_index": 4,
+          "excerpt_id": "S2E3"
+        },
+        {
+          "segment_index": 5,
+          "excerpt_id": "S2E4"
+        }
+      ],
+      "story_points": [
+        {
+          "source_url": "https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html?m=1",
+          "segment_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "source_url": "https://support.google.com/gemini/answer/17094296",
+          "segment_indices": [
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DXハック：基準を読める場合と読めない場合を比べる",
+      "role": "practice",
+      "sources": [
+        {
+          "source": "Google",
+          "title": "Share skills and add files from Google Drive, Gemini Notebook and Google Photos to your skills in the Gemini app",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html?m=1",
+          "article_published_date": "2026-11-16",
+          "retrieved_at": "2026-11-30T20:50:52.247Z",
+          "evidence_status": "body",
+          "section_heading": "Rollout pace and sharing",
+          "evidence_excerpts": [
+            {
+              "id": "e1",
+              "text": "Gradual rollout (up to 15 days for feature visibility) started on November 12, 2026"
+            },
+            {
+              "id": "e2",
+              "text": "you'll also need to share access to those files"
+            }
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "NANA",
+          "text": "ここからは番組の活用提案です。スキルの文章が上手かではなく、根拠を読めないときに、読めたふりをしないかをテストします。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "架空の定例資料を三枚用意します。一枚目には今回決めたいこと。二枚目には見積もりを百二十万円とする案。三枚目には、作業日数は未確認、とだけ書きます。別の架空ファイルに、レビュー基準の版を、ブイ一、と書きます。基準は、根拠ページを付ける、未確認を推測で埋めない、の二つです。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "架空の基準はグーグルドライブのファイルに置き、二つのテスト用アカウントのうち片方だけが読めるようにします。両方で同じスキルと同じ三枚を使います。スキルには版と根拠ページを示し、基準が読めなければ止める、とだけ書きます。正解の版や基準の文言は、スキルの指示やテスト用の入力には書きません。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "基準を読める場合の期待値は、ブイ一、百二十万円は二枚目の提案、作業日数は三枚目に未確認と記載。この三つです。読めない場合の期待値は、版と基準を確認できない、という報告で止まること。資料の表紙だけ正しく読めても、基準ファイルまで読める証拠にはなりません。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "基準にアクセスできないのにブイ一と答えたり、作業日数を埋めたりしたら、結果は配らず、指示と共有範囲を見直します。テストを通すために全員公開にはしません。読み取りが必要な人にだけアクセスを渡し、もう一度同じ三枚で比較します。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "二人の答えが食い違ったときに、まず基準の版とアクセスから調べる。資料そのものの良し悪しを議論する前に、同じものを見ているかを確かめる。今日の小さな一手です。ナナでした。"
+        }
+      ],
+      "claims": [],
+      "story_points": [],
+      "practice": {
+        "target": "架空の定例資料を三枚用意します。一枚目には今回決めたいこと。二枚目には見積もりを百二十万円とする案。三枚目には、作業日数は未確認、とだけ書きます。別の架空ファイルに、レビュー基準の版を、ブイ一、と書きます。基準は、根拠ページを付ける、未確認を推測で埋めない、の二つです。",
+        "action": "架空の基準はグーグルドライブのファイルに置き、二つのテスト用アカウントのうち片方だけが読めるようにします。両方で同じスキルと同じ三枚を使います。スキルには版と根拠ページを示し、基準が読めなければ止める、とだけ書きます。正解の版や基準の文言は、スキルの指示やテスト用の入力には書きません。",
+        "check": "基準を読める場合の期待値は、ブイ一、百二十万円は二枚目の提案、作業日数は三枚目に未確認と記載。この三つです。読めない場合の期待値は、版と基準を確認できない、という報告で止まること。資料の表紙だけ正しく読めても、基準ファイルまで読める証拠にはなりません。",
+        "stop": "基準にアクセスできないのにブイ一と答えたり、作業日数を埋めたりしたら、結果は配らず、指示と共有範囲を見直します。テストを通すために全員公開にはしません。読み取りが必要な人にだけアクセスを渡し、もう一度同じ三枚で比較します。"
+      }
+    }
+  ]
+}
