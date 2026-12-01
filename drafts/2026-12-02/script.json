@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "broadcast_date": "2026-12-02",
+  "timezone": "Asia/Tokyo",
+  "script_id": "masuradio-20261202-work-v1",
+  "episode_title": "AIが出した修正案、検証待ちから消さない",
+  "chapters": [
+    {
+      "title": "GitHub Actions、待機中の検証が入れ替わる条件",
+      "role": "report",
+      "sources": [
+        {
+          "source": "GitHub",
+          "title": "GitHub Actions concurrency groups now allow larger queues",
+          "url": "https://github.blog/changelog/2026-05-07-github-actions-concurrency-groups-now-allow-larger-queues/",
+          "article_published_date": "2026-05-07",
+          "retrieved_at": "2026-12-01T20:14:32.334Z",
+          "evidence_status": "body",
+          "section_heading": "GitHub Actions concurrency groups now allow larger queues",
+          "evidence_excerpts": [
+            {
+              "id": "e1",
+              "text": "the pending run was canceled and replaced"
+            },
+            {
+              "id": "e2",
+              "text": "up to 100 queued jobs or workflow runs per concurrency group"
+            }
+          ]
+        },
+        {
+          "source": "GitHub",
+          "title": "Control the concurrency of workflows and jobs",
+          "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency",
+          "article_published_date": null,
+          "retrieved_at": "2026-12-01T20:14:32.334Z",
+          "evidence_status": "body",
+          "section_heading": "Using concurrency in different scenarios",
+          "evidence_excerpts": [
+            {
+              "id": "e1",
+              "text": "is not allowed and will result in a workflow validation error"
+            },
+            {
+              "id": "e2",
+              "text": "not the time each workflow was dispatched"
+            },
+            {
+              "id": "e3",
+              "text": "When the queue is full"
+            }
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "NANA",
+          "text": "おはようございます、ナナです。AIが三つの修正案を作って、順番にテストするつもりで流した。でも朝に結果が二つしかない。テストの失敗を調べる前に、三つとも実行されたかを見てみましょう。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "ギットハブの五月七日の案内では、同じ並行実行グループでは従来、実行中が一つ、待機が一つでした。そこにさらに実行が入ると、先に待っていた実行が取り消され、後から来た実行に置き換わると説明しています。公式ドキュメントでは、この待機一つが現在も既定です。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "一方、キューをマックスにすると、同じグループの待機枠は最大百件になります。百件が同時に走るわけではなく、順に実行するための待機枠です。公式ドキュメントでは、枠が埋まった後に追加の実行が来ると、その追加分が取り消されます。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "この設定は、実行中の仕事も取り消すキャンセル・イン・プログレスをトゥルーにする設定とは併用できません。両方を指定すると、ワークフローの検証エラーになります。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "順番にも注意が要ります。公式ドキュメントの先入れ先出しは、各実行がそのグループで待ち始めた時刻を基準にします。起動ボタンを押した順番で必ず動く、という意味ではありません。"
+        }
+      ],
+      "claims": [
+        {
+          "segment_index": 1,
+          "excerpt_id": "S1E1"
+        },
+        {
+          "segment_index": 2,
+          "excerpt_id": "S1E2"
+        },
+        {
+          "segment_index": 2,
+          "excerpt_id": "S2E3"
+        },
+        {
+          "segment_index": 3,
+          "excerpt_id": "S2E1"
+        },
+        {
+          "segment_index": 4,
+          "excerpt_id": "S2E2"
+        }
+      ],
+      "story_points": [
+        {
+          "source_url": "https://github.blog/changelog/2026-05-07-github-actions-concurrency-groups-now-allow-larger-queues/",
+          "segment_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "source_url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency",
+          "segment_indices": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DXハック：架空の三件が全部テストされたか比べる",
+      "role": "practice",
+      "sources": [
+        {
+          "source": "GitHub",
+          "title": "Control the concurrency of workflows and jobs",
+          "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency",
+          "article_published_date": null,
+          "retrieved_at": "2026-12-01T20:14:32.334Z",
+          "evidence_status": "body",
+          "section_heading": "Using concurrency in different scenarios",
+          "evidence_excerpts": [
+            {
+              "id": "e1",
+              "text": "is not allowed and will result in a workflow validation error"
+            },
+            {
+              "id": "e2",
+              "text": "not the time each workflow was dispatched"
+            },
+            {
+              "id": "e3",
+              "text": "When the queue is full"
+            }
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "NANA",
+          "text": "ここからは番組の活用提案です。設定が正しそうかを眺めるより、小さな三件で、途中の一件が消えるかどうかを比べます。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "対象は、AIが作った複数の差分を、同じ設定で順に検証したいときです。試す場所は、実際の配備にはつながっていないテスト用リポジトリ。入力は、架空の差分エー、ビー、シーの三つです。成果物を作る代わりに、各実行が自分の識別子と、検証の開始と終了をログに出すだけにします。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "まず、三つの実行に同じグループ名を使い、待機数の指定は省きます。エーを短い待機で実行中に保ち、その間にビーを起動します。ビーが待機に入ったと画面で確認してから、シーを起動します。次に、ほかの条件は変えず、キューの設定をマックスにして同じ順で試します。どちらの回も、エーが終了する前にシーまで待機に入れるよう、テストの待ち時間を調整します。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "確認は二つです。初期設定ではビーが取り消され、マックスの設定ではエー、ビー、シーがすべて完了するか。もう一つは、各実行のテスト区間が重なっていないか。結果は識別子ごとに、取り消し、失敗、成功を分けて記録します。完了した件数だけでは、どの差分が抜けたか分かりません。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "ビーの待機を確認する前にエーが終わったり、設定変更以外の理由で取り消されたりしたら、その回は比較に使いません。三つの完了が運用上の必須条件なら、件数が合わないまま次の処理へ進めず、再実行する対象を特定してから判断します。"
+        },
+        {
+          "speaker": "NANA",
+          "text": "最後に一つ。朝の報告では、テスト成功を数える前に、投入した識別子と結果の識別子を突き合わせる。いつでも欲しいのが最新版だけなのか、一件も落としたくない仕事なのかで、待機の設定を選びます。ナナでした。"
+        }
+      ],
+      "claims": [],
+      "story_points": [],
+      "practice": {
+        "target": "対象は、AIが作った複数の差分を、同じ設定で順に検証したいときです。試す場所は、実際の配備にはつながっていないテスト用リポジトリ。入力は、架空の差分エー、ビー、シーの三つです。成果物を作る代わりに、各実行が自分の識別子と、検証の開始と終了をログに出すだけにします。",
+        "action": "まず、三つの実行に同じグループ名を使い、待機数の指定は省きます。エーを短い待機で実行中に保ち、その間にビーを起動します。ビーが待機に入ったと画面で確認してから、シーを起動します。次に、ほかの条件は変えず、キューの設定をマックスにして同じ順で試します。どちらの回も、エーが終了する前にシーまで待機に入れるよう、テストの待ち時間を調整します。",
+        "check": "確認は二つです。初期設定ではビーが取り消され、マックスの設定ではエー、ビー、シーがすべて完了するか。もう一つは、各実行のテスト区間が重なっていないか。結果は識別子ごとに、取り消し、失敗、成功を分けて記録します。完了した件数だけでは、どの差分が抜けたか分かりません。",
+        "stop": "ビーの待機を確認する前にエーが終わったり、設定変更以外の理由で取り消されたりしたら、その回は比較に使いません。三つの完了が運用上の必須条件なら、件数が合わないまま次の処理へ進めず、再実行する対象を特定してから判断します。"
+      }
+    }
+  ]
+}
