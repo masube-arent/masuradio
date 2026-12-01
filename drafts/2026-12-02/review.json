@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "script_sha256": "4a3360bde2f3c9a5091897fa99ba5b37a9f889260e3e370b9a389383d0b66a62",
+  "reviewed_at": "2026-12-01T20:15:19.699Z",
+  "reviewer": "independent-work-review",
+  "decision": "approved",
+  "checks": [
+    "primary_sources_opened",
+    "every_spoken_claim_checked",
+    "numeric_and_product_scope_checked",
+    "facts_and_proposals_separated",
+    "dx_target_action_check_stop_present",
+    "public_information_only",
+    "no_long_source_copying"
+  ],
+  "issues": []
+}
